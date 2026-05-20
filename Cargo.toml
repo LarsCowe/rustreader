@@ -1,0 +1,8 @@
+[package]
+name = "rustreader"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+feed-rs = "2.3.1"
+ureq = "3.3.0"
